@@ -1,4 +1,7 @@
 {
+  "enabledPlugins": {
+    "token-optimizer@synced": false
+  },
   "permissions": {
     "deny": [
       "Read(node_modules/**)",

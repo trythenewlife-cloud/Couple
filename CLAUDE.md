@@ -17,6 +17,6 @@
 - 대안: 사용자 업로드 mp4, Higgsfield `video_analysis_create` (크레딧 차감, 매번 동의 필요).
 - `.claude/skills/youtube-digest` 는 자막 전용. 자막 없는 애니 숏츠에는 효과 적음.
 - yt-dlp 는 `pip install -r requirements.txt`, JS 런타임은 node 사용.
-- token-optimizer 플러그인 훅이 .jpg Read 를 막는다. 컨택트시트를 보려면 훅 예외가 필요하다.
+- token-optimizer 플러그인은 `.claude/settings.json` enabledPlugins 로 이 저장소에서 꺼 둠 (계정 동기화 플러그인).
 - 영상 원본(mp4 등)은 .gitignore, 분석 텍스트와 시트 이미지는 커밋.
 - 기존 작품 캐릭터·그림체 복제 금지. 연출 공식과 소재 패턴만 추출.
