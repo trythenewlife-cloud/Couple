@@ -12,7 +12,7 @@ description: 사용자가 YouTube/Shorts/TikTok/Reels 링크나 영상 파일을
    - 기본: `watch` 스킬 Gemini 엔진. 환경변수 GEMINI_API_KEY 사용.
      `WATCH_GEMINI_MODEL=gemini-flash-latest timeout 290 python3 .claude/skills/watch/scripts/watch.py "<URL>" --start 0 --end 60 --question "<분석 질문>" > references/<폴더>/gemini.md`
      - `--start/--end` 를 꼭 준다 (static 모드, 약 1분). 기본 agentic 모드는 5분을 넘겨 프록시가 끊는다.
-     - 503(과부하)이면 20초 쉬고 gemini-2.5-flash, gemini-3.5-flash 순으로 재시도. 여러 개는 순차 실행.
+     - 503(과부하)이면 20초 쉬고 gemini-3.5-flash-lite 로 재시도 (빠르지만 묘사가 덜 정확할 수 있음). gemini-2.5-flash 는 404. 여러 개는 순차 실행.
      - 질문은 TEMPLATE 항목(장면별 타임라인, 훅, 그림체, 색감, 자막, 음성, 컷 수, 엔딩, 공감)을 그대로 묻는다.
    - 사용자가 mp4를 올렸으면: `python3 tools/fetch_ref.py "<URL>" --video <파일> ` → cuts.json + sheet_*.jpg 를 Read 로 본다.
    - Higgsfield `video_analysis_create` (youtube_url) → `video_analysis_status` 폴링. 크레딧 차감이므로 매번 사용자 동의 후 실행. 결과 장면 목록을 analysis.md 에 반영.
