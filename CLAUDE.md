@@ -12,7 +12,10 @@
 
 ## 환경 제약
 - 클라우드에서 YouTube 영상 스트림은 403 (봇 확인). 메타·자막·썸네일만 받아진다.
-- 비주얼 분석: 사용자 업로드 mp4, 또는 Higgsfield `video_analysis_create` (크레딧 차감, 매번 동의 필요).
+- 비주얼 분석 기본: `.claude/skills/watch` (claude-video) Gemini 엔진, gemini-flash-latest, `--start 0 --end 60`. 결과는 `gemini.md`.
+- 프록시가 5분 넘는 요청을 끊는다. Gemini 503 과부하가 잦아 순차 실행 + 재시도.
+- 대안: 사용자 업로드 mp4, Higgsfield `video_analysis_create` (크레딧 차감, 매번 동의 필요).
+- `.claude/skills/youtube-digest` 는 자막 전용. 자막 없는 애니 숏츠에는 효과 적음.
 - yt-dlp 는 `pip install -r requirements.txt`, JS 런타임은 node 사용.
 - token-optimizer 플러그인 훅이 .jpg Read 를 막는다. 컨택트시트를 보려면 훅 예외가 필요하다.
 - 영상 원본(mp4 등)은 .gitignore, 분석 텍스트와 시트 이미지는 커밋.
