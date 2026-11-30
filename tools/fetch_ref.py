@@ -38,6 +38,7 @@ def fetch_youtube(url: str, out: Path | None, try_video: bool) -> tuple[Path, Pa
         "quiet": True,
         "no_warnings": True,
         "noprogress": True,
+        "ignore_no_formats_error": True,
         "js_runtimes": {"node": {}},
     }
     with yt_dlp.YoutubeDL({**base, "skip_download": True}) as ydl:
