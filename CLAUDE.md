@@ -12,6 +12,7 @@
 
 ## 환경 제약
 - 클라우드에서 YouTube 영상 스트림은 403 (봇 확인). 메타·자막·썸네일만 받아진다.
+- 인스타 릴스는 yt-dlp 다운로드가 된다. `fetch_ref.py <릴스 URL>` 한 번으로 메타 + 컷 + 시트.
 - 비주얼 분석 기본: `.claude/skills/watch` (claude-video) Gemini 엔진, gemini-flash-latest, `--start 0 --end 60`. 결과는 `gemini.md`.
 - 프록시가 5분 넘는 요청을 끊는다. Gemini 503 과부하가 잦아 순차 실행 + 재시도.
 - 대안: 사용자 업로드 mp4, Higgsfield `video_analysis_create` (크레딧 차감, 매번 동의 필요).

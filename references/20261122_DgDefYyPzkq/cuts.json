@@ -1,0 +1,14 @@
+{
+  "duration_sec": 30.04,
+  "cut_times_sec": [
+    5.83
+  ],
+  "shot_count": 2,
+  "avg_shot_sec": 15.02,
+  "shot_lengths_sec": [
+    5.83,
+    24.21
+  ],
+  "first_cut_sec": 5.83,
+  "scene_threshold": 0.3
+}

@@ -14,6 +14,9 @@ description: 사용자가 YouTube/Shorts/TikTok/Reels 링크나 영상 파일을
      - `--start/--end` 를 꼭 준다 (static 모드, 약 1분). 기본 agentic 모드는 5분을 넘겨 프록시가 끊는다.
      - 503(과부하)이면 20초 쉬고 gemini-3.5-flash-lite 로 재시도 (빠르지만 묘사가 덜 정확할 수 있음). gemini-2.5-flash 는 404. 여러 개는 순차 실행.
      - 질문은 TEMPLATE 항목(장면별 타임라인, 훅, 그림체, 색감, 자막, 음성, 컷 수, 엔딩, 공감)을 그대로 묻는다.
+   - 인스타 릴스 링크: `python3 tools/fetch_ref.py "<릴스 URL>"` 가 영상을 내려받아 cuts.json + sheet_*.jpg 까지 만든다 (2026-11-30 확인).
+     sheet 를 Read 로 직접 보고, 소리는 `watch.py references/<폴더>/video.mp4 --engine gemini --question "<소리 질문>"` 로 확인. 조회수는 제공 안 됨.
+   - AI 생성 영상은 같은 배경 클립이 이어져 컷 감지가 적게 잡힌다. 시트로 샷 수를 직접 센다.
    - 사용자가 mp4를 올렸으면: `python3 tools/fetch_ref.py "<URL>" --video <파일> ` → cuts.json + sheet_*.jpg 를 Read 로 본다.
    - Higgsfield `video_analysis_create` (youtube_url) → `video_analysis_status` 폴링. 크레딧 차감이므로 매번 사용자 동의 후 실행. 결과 장면 목록을 analysis.md 에 반영.
    - 둘 다 없으면 썸네일 + 자막 + 메타만으로 분석하고, analysis.md 의 "분석 경로" 에 한계를 적는다.
