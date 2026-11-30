@@ -1,0 +1,9 @@
+# downloaded media stays local; analysis text, meta, cuts and contact sheets are committed
+references/**/video.*
+references/**/*.mp4
+references/**/*.webm
+references/**/*.mkv
+references/**/*.part
+references/**/src.*.vtt
+__pycache__/
+.DS_Store
