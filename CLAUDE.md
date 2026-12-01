@@ -9,6 +9,7 @@
 - `references/<date>_<id>/analysis.md`: 레퍼런스별 분석. 목록은 `references/INDEX.md`.
 - `style/STYLE_GUIDE.md`: 누적 스타일 가이드 (✅ 확정, 🧪 실험).
 - `trends/YYYY-MM.md`: 월별 트렌드 리포트. `ideas/BACKLOG.md`: 소재 후보.
+- `characters/CHARACTER_BIBLE.md`: 우리 캐릭터 (귀여운 3D 아기 용 커플, 파이리 등 기존 캐릭터와 겹치지 않게). 생성 프롬프트 기준.
 
 ## 환경 제약
 - 클라우드에서 YouTube 영상 스트림은 403 (봇 확인). 메타·자막·썸네일만 받아진다.
