@@ -9,3 +9,4 @@
 | 2026-11-28 | 20261128_itgI3Uae1ds | 여친이 결국 원하는 걸 얻는 세계 | 핫투데이 H2 Day (73.7만) | 14 | 222,218 | 1.71% | 실사풍 AI 인물 (애니 아님), 말하기→결과 3단 반복 |
 | 2026-11-30 | 20261130_screenrec_01 | When you're two opposites (인스타 릴스 녹화) | deans.and.beans | 16.8 | 좋아요 28.7만 | 공유 47.9만 | 햄스터 커플 샤워 온도 싸움, 1샷 무대사 루프 |
 | 2026-11-22 | 20261122_DgDefYyPzkq | When you try to split the food 50/50 (인스타 릴스) | capypapiofficial | 30 | 좋아요 57.5만 | 댓글 3,791 | 실사풍 AI 카피바라, 반반 나누기 반전, 무대사 |
+| 2026-11-27 | 20261127_DgQaPXxvz29 | My GF never has pockets (인스타 릴스) | capypapiofficial | 30 | 좋아요 6.6만 | 댓글 117 | 카피바라 커플 2편, 주머니 없는 여친 짐 → 카고바지 반전, 7샷 |
