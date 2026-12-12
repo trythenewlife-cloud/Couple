@@ -9,6 +9,7 @@
 - `references/<date>_<id>/analysis.md`: 레퍼런스별 분석. 목록은 `references/INDEX.md`.
 - `style/STYLE_GUIDE.md`: 누적 스타일 가이드 (✅ 확정, 🧪 실험).
 - `trends/YYYY-MM.md`: 월별 트렌드 리포트. `ideas/BACKLOG.md`: 소재 후보.
+- `automation/PLAN.md`: 제작 자동화 검토 (단계별 도구·비용, 화·금 예약안).
 - `characters/CHARACTER_BIBLE.md`: 우리 캐릭터 (귀여운 3D 아기 용 커플, 파이리 등 기존 캐릭터와 겹치지 않게). 생성 프롬프트 기준.
 
 ## 환경 제약
