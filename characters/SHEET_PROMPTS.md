@@ -8,8 +8,8 @@
 ```
 Create an original character design of a cute baby dragon couple, standing side by side, full body, front view, plain light beige background.
 Style: cute stylized 3D, soft plush felt texture like a premium stuffed toy, big glossy dark eyes with white highlights, rosy blush cheeks, round mochi-shaped bodies, 2.5-head proportion, short stubby arms and legs, tiny bat-like wings, two small rounded horns, smooth tail with NO flame.
-Boyfriend (left): 1.3 times taller and chubbier, pastel mint green body, darker mint horns and three soft rounded back fins, cream wing membranes, wearing a cream hoodie with the text "Mochi Dragons" on the chest. Calm, serious expression.
-Girlfriend (right): smaller and rounder, peach pink body, one pink ribbon between her horns, heart-shaped tail tip, wearing a soft yellow cardigan. Cheerful smile.
+Boyfriend (left): 1.3 times taller and chubbier, muted sage green body, darker green horns and three soft rounded back fins, cream wing membranes, wearing a beige-cream hoodie with the text "Mochi Dragons" on the chest. Calm, serious expression.
+Girlfriend (right): smaller and rounder, apricot peach pink body, one pink ribbon between her horns, heart-shaped tail tip, wearing a soft yellow cardigan. Cheerful smile.
 Soft warm studio lighting, no outlines, no text other than the hoodie, vertical 9:16.
 Not a Pokemon, not orange, no lizard shape.
 ```
